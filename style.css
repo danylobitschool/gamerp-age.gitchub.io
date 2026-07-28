@@ -1,0 +1,71 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    background-color: rgba(56, 0, 0);
+    color: rgb(255, 7, 7);
+    padding: 20px;
+    font-size: larger;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+}
+header{
+    border-radius: 20px;
+    font-size: x-large;
+    background-color: rgba(80, 7, 7, 0.797);
+    padding: 15px ;
+    text-align: center;
+    position: fixed;
+    top: 0px;
+    left: 0px;
+    right: 10px;
+    width: 100%;
+    height: 20vh;
+}
+.main{ 
+    display: flex;
+    gap: 20px;
+    margin-top: 175px;
+
+}
+.left_col{
+    width: 70%;
+    min-width: 300px;
+
+}
+.right_col{
+        width: 30%;
+        min-width: 100px;
+}
+.card{ 
+    border-radius: 20px;
+    padding: 20px;
+    margin-top: 20px;
+    background-color: rgb(83, 22, 1);
+    border: 1px solid red;
+}
+.image{
+    background-color: rgb(234, 87, 87);
+    padding: 20px;
+    background-size: cover;
+    background-position: center;
+}
+footer{
+    margin-top: 50px;
+    border-radius: 20px;
+    font-size: x-large;
+    background-color: rgba(255, 255, 255, 0.085);
+    padding: 15px ;
+    text-align: center;
+}
+.icon{
+    font-size: 40px;
+    text-decoration: none;
+    color: brown;
+    transition: all 1s;
+}
+.icon:hover{
+    font-size: 50px;
+    color: rgb(205, 47, 47);
+    transform: rotateZ(90deg);
+}
